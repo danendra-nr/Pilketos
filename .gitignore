@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Database & generated data
+server/data/*.sqlite
+server/data/*.sqlite-wal
+server/data/*.sqlite-shm
+server/data/backups/
+server/data/sample-tokens.csv
+
+# Uploaded candidate photos (keep empty directory)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Frontend build output
+client/dist/
+
+# Environment variables
+.env
+.env.*
+!server/.env.example
+!client/.env.example
+
+# Logs & OS files
+*.log
+.DS_Store

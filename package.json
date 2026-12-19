@@ -1,0 +1,15 @@
+{
+  "name": "pilketos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sistem Pemilihan Ketua OSIS Berbasis Web (High Concurrency & Lightweight)",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "seed": "npm --prefix server run seed",
+    "start": "npm --prefix server start",
+    "loadtest": "npm --prefix server run loadtest"
+  }
+}
